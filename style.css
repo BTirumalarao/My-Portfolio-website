@@ -1,0 +1,409 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+html{
+    scroll-behavior: smooth;
+}
+.arrow{
+    position: absolute;
+    right: 30px;
+    bottom: 0px;
+}
+.arrow img{
+    width: 70px;
+}
+.education,.homepage, .skills, .contacts{
+    position: relative;
+}
+
+/* header Section */
+header{
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    gap: 300px;
+}
+.logoname{
+    margin-left: 60px;
+    padding: 30px;
+}
+.headerdetails{
+   display: flex;
+   align-items: center;
+   text-align: center;
+   justify-content: space-between;
+   gap: 30px;
+   margin-right: 60px;
+   font-weight: bold;
+   font-size: 20px;
+   list-style: none;
+}
+.headerdetails:hover{
+    color:#f9004d; 
+}
+a{
+    text-decoration: none;
+    color: #f9004d;
+}
+a:hover{
+   color: white;
+   text-decoration: underline;
+   text-underline-offset: 10px;
+}
+.togglebar{
+    display: none;
+}
+
+/* Main content details */
+.homepage{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 85vh;
+    
+}
+.homepageleft{
+    margin-left: 250px;
+    width: 50vh;
+}
+.homepageright{
+    margin-right: 250px;
+    align-items: end;
+    text-align: end;
+    float: inline-end;
+    width: 50vh;
+}
+#b1{
+    margin-top: 30px;
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+}
+#b1:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+
+/* About content */
+.aboutfulldetails{
+    height: 100vh; 
+}
+.aboutdetails{
+    text-align: justify;
+   align-items: center;
+    margin-right: 100px;
+    font-size: 20px;  
+    margin-left: 250px;
+    line-height: 40px;
+    color: pink;
+}
+.button1:hover{
+    
+}
+
+/* Education details */
+#h1{
+    margin-left: 60px;
+    text-decoration: underline;
+    padding-top: 50px;
+    text-align: center;
+    font-style: serif;
+    font-weight: 400;
+       
+    color: #f9004d;
+}
+.education{
+    flex-wrap: wrap;
+    height: 170vh; 
+}
+.cards{
+    display: flex;
+flex-wrap: wrap;
+}
+.card1{
+    margin-left: 150px;
+    border: 1px solid pink;
+    width: 300px;
+    height: 250px;
+    background-color: rgb(44, 43, 43);
+    border: none;
+    flex-wrap: wrap;
+    color: pink;
+}
+.card2{
+    margin-left: 100px;
+    border: 1px solid black;
+    width: 300px;
+    height: 250px;
+    background-color: rgb(44, 43, 43);
+    border: none;
+    flex-wrap: wrap;
+    color: pink;
+}
+.card3{
+    border: none;
+    margin-left: 80px;
+    border: 1px solid black;
+    width: 300px;
+    height: 250px;
+    background-color: rgb(44, 43, 43);
+    padding: 40px;
+    color: pink;
+    flex-wrap: wrap;
+}
+.certificates{
+    display: flex;
+    margin-top: 50px;
+}
+
+
+/* projects */
+.projects{
+    height: 100vh;
+    flex-wrap: wrap;
+}
+.myprojects{
+
+}
+.pythonprojects{
+    display: flex;
+    color: #f9004d;
+    margin-left: 400px;
+    margin-top: 70px;
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.frontendprojects{
+    display: flex;
+    color: #f9004d;
+    margin-left: 400px;
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.datascienceprojects{
+    display: flex;
+    color: #f9004d;
+    margin-left: 400px;
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.databaseprojects{
+    display: flex;
+    color: #f9004d;
+    margin-left: 400px;
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.backendprojects{
+    display: flex;
+    color: #f9004d;
+    margin-left: 400px;
+    font-size: 25px;
+    padding-left: 70px;
+    padding-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.button1{
+   padding-top: 7px;
+   padding-left: 15px;
+    margin-left: 150px;
+    width: 90px;
+    height: 35px;
+    border-radius: 15px;
+    flex-wrap: wrap;
+    display: flex;
+} 
+.button2{
+    padding-top: 7px;
+    padding-left: 15px;
+     margin-left: 120px;
+     width: 90px;
+     height: 35px;
+     border-radius: 15px;
+     flex-wrap: wrap;
+     display: flex;
+ } 
+ .button3{
+    padding-top: 7px;
+    padding-left: 15px;
+     margin-left: 100px;
+     width: 90px;
+     height: 35px;
+     border-radius: 15px;
+     flex-wrap: wrap;
+     display: flex;
+ } 
+ .button4{
+    padding-top: 7px;
+    padding-left: 15px;
+     margin-left: 130px;
+     width: 90px;
+     height: 35px;
+     border-radius: 15px;
+     flex-wrap: wrap;
+     display: flex;
+ } 
+ .button5{
+    padding-top: 7px;
+    padding-left: 15px;
+     margin-left: 130px;
+     width: 90px;
+     height: 35px;
+     border-radius: 15px;
+     flex-wrap: wrap;
+     display: flex;
+ } 
+.button1:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+.button2:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+.button3:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+.button4:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+.button5:hover{
+    background-color: rgb(81, 80, 80);
+    color: #f9004d;
+}
+
+/* skills */
+.skills{
+}
+.skill1{
+    border: 1px solid black;
+    margin-left: 270px;
+    width: 800px;
+    height: 220px;
+    padding-left: 100px;
+    padding-top: 10px;
+    column-gap: 500px;
+    background-color: rgb(158, 156, 156);
+    border-radius: 30px;
+}
+.skill2{
+    border: 1px solid black;
+    margin-left: 270px;
+    width: 800px;
+    height: 200px;
+    padding-left: 100px;
+    padding-top: 10px;
+    column-gap: 500px;
+    background-color: rgb(158, 156, 156);
+    border-radius: 30px;
+}
+.skill3{
+    border: 1px solid black;
+    margin-left: 270px;
+    width: 800px;
+    height: 220px;
+    padding-left: 40px;
+    padding-top: 10px;
+    background-color: rgb(158, 156, 156);
+    border-radius: 30px;
+}
+.skill4{
+    border: 1px solid black;
+    margin-left: 270px;
+    width: 800px;
+    height: 220px;
+    padding-left: 100px;
+    padding-top: 10px;
+    background-color: rgb(158, 156, 156);
+    border-radius: 30px;
+}
+
+/* resume */
+.resume{
+    background-color: antiquewhite;
+    height: 100vh;
+}
+.resumebody{
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    width: 400px;
+    height: 200px;
+    margin-left: 450px;
+    margin-top: 100px;
+}
+
+
+/* contacts details */
+.contacts{
+display: flex;
+flex-wrap: wrap;
+height: 55vh;
+}
+.address{
+       display: flex;
+       border: 1px solid black;
+       width: 400px;
+       height: 210px;
+       margin-left: 200px;
+       padding: 30px;
+       background-color: rgb(158, 156, 156);
+}
+.email{
+    display: flex;
+    border: 1px solid black;
+    width: 430px;
+    height: 210px;
+    margin-left: 200px;
+    padding: 30px;
+    background-color: rgb(158, 156, 156);
+}
+
+/* animations */
+html{
+    scroll-behavior: smooth;
+}
+
+ @keyframes appear {
+    from{
+        opacity: 0;
+        scale: 0.5;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+    
+ }
+ .education,
+.homepage, .skills, .contacts,
+ .aboutfulldetails, .projects, .resume{
+    animation: appear  linear;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+ }
